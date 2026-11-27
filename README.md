@@ -17,7 +17,7 @@ Currently this repo is setup as a [Claude Code plugin marketplace](https://code.
 ## Install
 
 ```
-/plugin marketplace add https://git.oliverkuehle.de/oliverkuehle/llm-agent-toolbox.git
+/plugin marketplace add https://github.com/oliverkuehle/llm-agent-toolbox.git
 /plugin install <plugin>@llm-agent-toolbox
 ```
 
