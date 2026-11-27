@@ -1,18 +1,18 @@
 # llm-agent-toolbox
 
-My instructions, skills and prompts. For sharing and versioning purposes.
+My instructions, skills and hooks. For sharing and versioning purposes.
 
 Currently this repo is setup as a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces).
 
 ## Plugins
 
-| Plugin              | Skills                               | For                                       |
-| ------------------- | ------------------------------------ | ----------------------------------------- |
-| `obsidian-personal` | `obsidian-vault`, `obsidian-parents` | My personal Obsidian vault                |
-| `obsidian-work`     | `obsidian-vault`, `obsidian-parents` | My work Obsidian vault                    |
-| `zotero`            | `zotero-cli`                         | My Zotero library                         |
-| `rules`             | none (SessionStart hook)             | Rules copied into `~/.claude/rules/`      |
-| `mattpocock-curated` | `wait-what`, `teach`, `grilling`, `chief-of-staff`, `code-review`, `implement-spec` | A selection of [Matt Pocock's skills](https://github.com/mattpocock/skills) (see its `CREDITS.md`) |
+| Plugin               | For                                                                            |
+| -------------------- | -------------------------------------------------------------------------------|
+| `obsidian-personal`  | Conventions, parent suggestions and publishing for my personal Obsidian vault  |
+| `obsidian-work`      | Conventions and parent suggestions for my work Obsidian vault                  |
+| `zotero`             | Search, read and organise a Zotero library with `zotero-cli`                   |
+| `rules`              | Copies agent instructions into `~/.claude/rules/`                              |
+| `mattpocock-curated` | Subset of [Matt Pocock's skills](https://github.com/mattpocock/skills)         |
 
 ## Install
 
@@ -40,9 +40,6 @@ plugins/<plugin>/
 ├── hooks/hooks.json                hooks (e.g. SessionStart), optional
 ├── scripts/                        scripts the hooks run
 └── skills/<skill>/
-    ├── SKILL.md
-    ├── *.md                        extra files loaded on demand (e.g. references.md)
-    └── scripts/                    scripts the skill runs
 ```
 
 ## Contributing
