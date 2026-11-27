@@ -1,0 +1,9 @@
+{
+  "name": "rules",
+  "version": "0.1.0",
+  "description": "Rules shared across all machines: a SessionStart hook copies the plugin's rules/*.md into ~/.claude/rules/.",
+  "author": {
+    "name": "Oliver Kühle",
+    "email": "hello@oliverkuehle.de"
+  }
+}

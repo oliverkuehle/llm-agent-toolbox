@@ -12,6 +12,7 @@ Currently this repo is setup as a [Claude Code plugin marketplace](https://code.
 | `obsidian-work`     | `obsidian-vault`, `obsidian-parents` | My work Obsidian vault                    |
 | `zotero`            | `zotero-cli`                         | My Zotero library                         |
 | `global-memory`     | none (SessionStart hook)             | Memory shared across all projects         |
+| `rules`             | none (SessionStart hook)             | Rules copied into `~/.claude/rules/`      |
 | `mattpocock-curated` | `wait-what`, `teach`, `grilling`, `chief-of-staff`, `code-review`, `implement-spec` | A selection of [Matt Pocock's skills](https://github.com/mattpocock/skills) (see its `CREDITS.md`) |
 
 ## Install
@@ -37,6 +38,8 @@ Bump `version` in the plugin's `.claude-plugin/plugin.json` when changing a plug
 .claude-plugin/marketplace.json     lists the plugins
 plugins/<plugin>/
 ├── .claude-plugin/plugin.json      plugin manifest
+├── hooks/hooks.json                hooks (e.g. SessionStart), optional
+├── scripts/                        scripts the hooks run
 └── skills/<skill>/
     ├── SKILL.md
     ├── *.md                        extra files loaded on demand (e.g. references.md)

@@ -32,6 +32,11 @@
       "name": "mattpocock-curated",
       "source": "./plugins/mattpocock-curated",
       "description": "A small selection of Matt Pocock's skills: wait-what, teach, grilling, chief-of-staff, code-review and implement-spec."
+    },
+    {
+      "name": "rules",
+      "source": "./plugins/rules",
+      "description": "Rules shared across all machines: a SessionStart hook copies the plugin's rules/*.md into ~/.claude/rules/."
     }
   ]
 }
