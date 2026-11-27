@@ -1,6 +1,6 @@
 ---
 name: obsidian-parents
-description: Find and suggest fitting `parents` (topic notes / MoCs, existing or not yet created) for one or more notes in an Obsidian vault, then apply them on approval. Use whenever you work with an Obsidian vault and need to set or check a note's parents, e.g. when creating or sorting a note, when the user asks for parents, topics or where a note belongs, or runs /obsidian-parents <note>.
+description: Suggest and apply fitting `parents` (topic notes / MoCs) for notes in an Obsidian vault. Use when setting or checking a note's parents, or on /obsidian-parents <note>.
 ---
 
 # Suggest parents

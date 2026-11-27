@@ -1,6 +1,6 @@
 ---
 name: obsidian-vault
-description: Rules for working in a personal Obsidian vault (~/Obsidian), which uses `groups` (type) and `parents` (topic) frontmatter links instead of folders and tags, and publishes to oliverkuehle.de. Use before creating, editing, sorting, renaming, searching or publishing notes in this vault. Also use when the user writes "ob:" or "obsidian:" followed by terms: search the vault for each term and look for a note with that filename (`omakase` → `Omakase.md`).
+description: Rules for my personal Obsidian vault named "Obsidian", published to oliverkuehle.de. Use before creating, editing, sorting, renaming, searching or publishing notes in it.
 ---
 
 # Personal Obsidian vault
