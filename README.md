@@ -11,7 +11,6 @@ Currently this repo is setup as a [Claude Code plugin marketplace](https://code.
 | `obsidian-personal` | `obsidian-vault`, `obsidian-parents` | My personal Obsidian vault                |
 | `obsidian-work`     | `obsidian-vault`, `obsidian-parents` | My work Obsidian vault                    |
 | `zotero`            | `zotero-cli`                         | My Zotero library                         |
-| `global-memory`     | none (SessionStart hook)             | Memory shared across all projects         |
 | `rules`             | none (SessionStart hook)             | Rules copied into `~/.claude/rules/`      |
 | `mattpocock-curated` | `wait-what`, `teach`, `grilling`, `chief-of-staff`, `code-review`, `implement-spec` | A selection of [Matt Pocock's skills](https://github.com/mattpocock/skills) (see its `CREDITS.md`) |
 
