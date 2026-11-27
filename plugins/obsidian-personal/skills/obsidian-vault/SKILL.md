@@ -21,15 +21,15 @@ Every note has at least one group, and can have several when it really is severa
 | ------------------- | ---------------------------------------------------------------------------------------------------------- |
 | `notes`             | Default. Own notes: concepts, topic notes, cheat sheets, lists                                             |
 | `documentations`    | How-tos, runbooks, setup guides, specifications, epic docs, spikes                                         |
-| `writing`           | Own longer-form texts and essays                                                                           |
+| `writing`           | Longer-form texts, articles or essays by me or others. Own texts have me in `authors` |
 | `analytics`         | Data evaluations, survey results                                                                           |
 | `meetings`          | 1:1s, jour fixes, annual talks, sprint ceremonies                                                          |
 | `projects`          | Things I build or work on                                                                                  |
 | `quotes`            | A single quote                                                                                             |
-| `clippings`         | Pasted external content, **verbatim**: never summarised or commented                                       |
+| `clippings`         | Pasted external content, **verbatim**: never commented or interpreted. Add the type group if one fits (see below) |
 | `books`             | Books I've read or am reading                                                                              |
 | `research papers`   | Academic papers                                                                                            |
-| `websites`          | Websites, blogs and tools as a whole (not a single article)                                                |
+| `websites`          | Websites, blogs and tools as a whole (not a single articles or posts)                                                |
 | `videos`            | YouTube videos, talks                                                                                      |
 | `movies`            | Films and documentaries                                                                                    |
 | `series episodes`   | Single episodes of a series                                                                                |
@@ -42,7 +42,12 @@ Every note has at least one group, and can have several when it really is severa
 | `attention seekers` | Status group, alongside another group: notes I'm working on. Remove it when the work is done               |
 | `groups`            | Only the group hub notes themselves                                                                        |
 
-A note with my own summary or opinion of external material gets the group of the medium (`books`, `videos`, `websites`, …), not `clippings`. It can have both if the original text is kept.
+`clippings` says what the note contains (verbatim copied text). The other groups (`writing`, `videos`, `podcast episodes`, `research papers`, `books`, …) say which media format it originates from (one specific item). Combine them like this:
+
+- **Verbatim copy of an item with a fitting group** (e.g. an article's text, a video transcript): `clippings` + that group.
+- **Verbatim copy with no fitting group** (recipes, social media posts, …): `clippings` only.
+- **My own summary or opinion of external material:** the item's group only, without `clippings`.
+- **My own texts:** `writing`, with me in `authors`, so they can be told apart from articles by others.
 
 ## Parents
 
