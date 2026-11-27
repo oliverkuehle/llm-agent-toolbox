@@ -33,6 +33,7 @@ Every note has at least one group, and can have several when it really is severa
 | `videos`            | YouTube videos, talks                                                                                      |
 | `movies`            | Films and documentaries                                                                                    |
 | `series episodes`   | Single episodes of a series                                                                                |
+| `games`             | Video games, board games and other games                                                                   |
 | `podcast episodes`  | Single podcast episodes                                                                                    |
 | `lectures`          | University courses, lectures, trainings, crash courses                                                     |
 | `presentations`     | Talks and slide decks                                                                                      |
