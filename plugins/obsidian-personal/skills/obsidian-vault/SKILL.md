@@ -24,7 +24,7 @@ Every note has at least one group, and can have several when it really is severa
 | `writing`           | Longer-form texts, articles or essays by me or others. Own texts have me in `authors` |
 | `analytics`         | Data evaluations, survey results                                                                           |
 | `meetings`          | 1:1s, jour fixes, annual talks, sprint ceremonies                                                          |
-| `projects`          | Things I build or work on                                                                                  |
+| `projects`          | Something someone builds or works on, a process (an app in development, a 40-day challenge). My own have me in `authors` |
 | `quotes`            | A single quote                                                                                             |
 | `clippings`         | Pasted external content, **verbatim**: never commented or interpreted. Add the type group if one fits (see below) |
 | `books`             | Books I've read or am reading                                                                              |
