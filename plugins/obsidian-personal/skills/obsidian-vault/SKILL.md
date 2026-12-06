@@ -71,9 +71,10 @@ Every note has at least one group, and can have several when it really is severa
 | `sources`   | URL and/or `"[[Link]]"` to where it came from                                 |
 | `quote`     | Full quote text (quotes only)                                                 |
 | `locations` | `"[[Link]]"` to where something was written or happened                       |
+| `rating`    | My own score, integer 0–10 (see "Rating System.md")                                       |
 | `date`      | `YYYY-MM-DD`                                                                  |
 
-- **Key order:** `aliases, groups, parents, attendees, authors, sources, quote, locations, date`, then for published notes `title, slugs, published, ongoing`, then any others alphabetically.
+- **Key order:** `aliases, groups, parents, attendees, authors, sources, quote, locations, rating, date`, then for published notes `title, slugs, published, ongoing`, then any others alphabetically.
 - **Lists** are multi-line YAML arrays with values sorted alphabetically. Links in frontmatter are quoted.
 - The Linter plugin enforces this when a note is saved in Obsidian, but write it correctly anyway.
 - **Templates:** are in `/Templates`.
