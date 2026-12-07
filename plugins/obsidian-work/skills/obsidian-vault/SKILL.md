@@ -71,10 +71,13 @@ Every note has at least one group, and can have several when it really is severa
 | `sources`   | URL and/or `"[[Link]]"` to where it came from                                 |
 | `quote`     | Full quote text (quotes only)                                                 |
 | `locations` | `"[[Link]]"` to where something was written or happened                       |
-| `rating`    | My own score, integer 0–10 (see "Rating System.md")                                       |
-| `date`      | `YYYY-MM-DD`                                                                  |
+| `rating`    | My own score, integer 0–10 (see "Rating System.md")                           |
+| `dates`     | When it happened: a list of `YYYY-MM-DD`, `YYYY-MM` or `YYYY`. Mainly for `meetings`, `presentations`, `lectures` and `private notes`. Otherwise `[]` |
+| `created`   | Day the note was made, `YYYY-MM-DD`. Set it when creating a note. Never change it |
+| `modified`  | Day of the last edit, `YYYY-MM-DD`. Set it to today whenever you edit a note |
+| `published` | Date the item came out, `YYYY-MM-DD`: an article, video, paper, book, or my own published text |
 
-- **Key order:** `aliases, groups, parents, attendees, authors, sources, quote, locations, rating, date`, then any others alphabetically.
+- **Key order:** `aliases, groups, parents, attendees, authors, sources, quote, locations, rating, dates, created, modified, published`, then any others alphabetically.
 - **Lists** are multi-line YAML arrays with values sorted alphabetically. Links in frontmatter are quoted.
 - There is no Linter plugin, so keep this by hand.
 - **Templates:** are in `/Templates`.
@@ -87,6 +90,9 @@ groups:
   - "[[documentations]]"
 parents:
   - "[[Azure AD]]"
+dates: []
+created: 2026-12-07
+modified: 2026-12-07
 ---
 ```
 
@@ -94,7 +100,7 @@ parents:
 
 - **People:** the filename is the full name, and nicknames go in `aliases`.
 - **Quotes:** the filename is `> ` plus the quote text. The text also goes in `quote`, the speaker in `authors`, and the origin in `sources`.
-- **Meetings:** always set `date`, and `attendees` if relevant.
+- **Meetings:** always set `dates`, and `attendees` if relevant.
 
 ## Rules
 

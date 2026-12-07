@@ -71,10 +71,13 @@ Every note has at least one group, and can have several when it really is severa
 | `sources`   | URL and/or `"[[Link]]"` to where it came from                                 |
 | `quote`     | Full quote text (quotes only)                                                 |
 | `locations` | `"[[Link]]"` to where something was written or happened                       |
-| `rating`    | My own score, integer 0–10 (see "Rating System.md")                                       |
-| `date`      | `YYYY-MM-DD`                                                                  |
+| `rating`    | My own score, integer 0–10 (see "Rating System.md")                           |
+| `dates`     | When it happened: a list of `YYYY-MM-DD`, `YYYY-MM` or `YYYY`. Mainly for `meetings`, `presentations`, `lectures` and `private notes`. Otherwise `[]` |
+| `created`   | Day the note was made, `YYYY-MM-DD`. Set once by the Linter or template. Never change it |
+| `modified`  | Day of the last edit, `YYYY-MM-DD`. The Linter updates it on save. When editing outside Obsidian, set it to today |
+| `published` | Date the item came out, `YYYY-MM-DD`: an article, video, paper, book, or my own published text |
 
-- **Key order:** `aliases, groups, parents, attendees, authors, sources, quote, locations, rating, date`, then for published notes `title, slugs, published, ongoing`, then any others alphabetically.
+- **Key order:** `aliases, groups, parents, attendees, authors, sources, quote, locations, rating, dates, created, modified, published, ongoing, public, slugs, title`. The Linter puts any other key before these, sorted alphabetically.
 - **Lists** are multi-line YAML arrays with values sorted alphabetically. Links in frontmatter are quoted.
 - The Linter plugin enforces this when a note is saved in Obsidian, but write it correctly anyway.
 - **Templates:** are in `/Templates`.
@@ -87,6 +90,9 @@ groups:
   - "[[notes]]"
 parents:
   - "[[Cognitive Science]]"
+dates: []
+created: 2026-12-07
+modified: 2026-12-07
 ---
 ```
 
@@ -105,9 +111,9 @@ parents:
 
 ## Publishing
 
-Notes with `published: true` go live on oliverkuehle.de within seconds.
+Notes with `public: true` go live on oliverkuehle.de within seconds. `published` is only a date and publishes nothing.
 
-- **Never publish on your own.** Don't set `published: true` or change `slugs` unless asked.
+- **Never publish on your own.** Don't set `public: true` or change `slugs` unless asked.
 - **Never publish anything from `private notes`.**
 
 When asked to publish a note or prepare it for the site, first read `publishing.md` in this skill's directory.
