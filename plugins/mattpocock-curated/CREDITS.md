@@ -10,8 +10,10 @@ copied at commit `4ae2317ddb22b046e26455e4f9c9b3aaaf62212d` (fetched 2026-11-05)
 | grilling | `skills/productivity/grilling` |
 | chief-of-staff | `skills/in-progress/chief-of-staff` |
 | code-review | `skills/engineering/code-review` |
+| to-spec | `skills/engineering/to-spec` |
+| to-tickets | `skills/engineering/to-tickets` |
 
-The Codex-only `agents/openai.yaml` files are left out. The Markdown files are copied unchanged, except for references to skills that are not copied and references to an external issue tracker.
+The Codex-only `agents/openai.yaml` files are left out. The Markdown files are copied unchanged, except for references to skills that are not copied and references to an external issue tracker. to-spec and to-tickets were added later (2026-12-10) from a newer version and rewritten to leave publishing to the user after review instead of using an issue tracker.
 
 ## License
 
