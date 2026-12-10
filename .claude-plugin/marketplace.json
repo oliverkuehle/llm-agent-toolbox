@@ -26,7 +26,7 @@
     {
       "name": "mattpocock-curated",
       "source": "./plugins/mattpocock-curated",
-      "description": "A small selection of Matt Pocock's skills: wait-what, teach, grilling, chief-of-staff, code-review and implement-spec."
+      "description": "A small selection of Matt Pocock's skills: wait-what, teach, grilling, chief-of-staff and code-review."
     },
     {
       "name": "rules",
