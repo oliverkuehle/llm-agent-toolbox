@@ -32,6 +32,7 @@ Every note has at least one group, and can have several when it really is severa
 | `websites`          | Websites, blogs and tools as a whole (not a single articles or posts)                                                |
 | `videos`            | YouTube videos, talks                                                                                      |
 | `movies`            | Films and documentaries                                                                                    |
+| `series`            | TV series as a whole (single episodes go in `series episodes`)                                             |
 | `series episodes`   | Single episodes of a series                                                                                |
 | `games`             | Video games, board games and other games                                                                   |
 | `podcast episodes`  | Single podcast episodes                                                                                    |
